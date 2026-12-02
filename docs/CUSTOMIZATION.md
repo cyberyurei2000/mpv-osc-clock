@@ -1,6 +1,6 @@
 # Clock Customization Options Guide
 
-Create a `osc-clock.conf` file inside your mpv `script-opts` directory.
+Create a `osc-clock.conf` file inside the `/script-opts` directory.
 
 ```
 • Windows:    C:\Users\%username%\AppData\Roaming\mpv\script-opts\osc-clock.conf
@@ -258,7 +258,7 @@ Create a `osc-clock.conf` file inside your mpv `script-opts` directory.
 - __Default:__ `C`
 
 #### Option: `fadekey`
-- Set keybind to make the clock translucid.
+- Set keybind to make the clock translucent.
 - Only works if the `fade` option is not set to `0`.
 - __Default:__ `;`
 

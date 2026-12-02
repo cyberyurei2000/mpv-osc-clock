@@ -4,9 +4,9 @@
 
 local opt = require "mp.options"
 
--- parameters: default user option values
--- change them using osc-clock.conf in the script-opts directory
--- for more info, check the README.txt or CUSTOMIZATION.md in the online repository
+-- default user option values
+-- do not touch, change them in osc-clock.conf
+-- for more info, check README.txt or the online repository
 local user_opts = {
     -- Clock options
     clock_font        = "default",              -- Set clock font
@@ -27,6 +27,7 @@ local user_opts = {
     clock_posy        = 28,                     -- Set clock Y position on screen
     clock_format      = "24",                   -- Set clock time format, will be ignored if clock_advformat is not empty
     clock_advformat   = "",                     -- Set clock time format using Lua's time notations (learn more at https://www.lua.org/pil/22.1.html)
+
     -- Date options
     date_enable       = false,                  -- Toggle date
     date_posx         = 68,                     -- Set date X position of the date on screen
@@ -48,17 +49,19 @@ local user_opts = {
     date_shadowalpha  = 0,                      -- Set date shadow transparency (0 = full opaque, 255 = full transparent)
     date_textspacing  = 4,                      -- Set spacing between individual characters
     date_edgeblur     = 1,                      -- Set date text edge blur, set 0 to disable
+
     -- General options
     duration          = 5,                      -- Set how many seconds the clock should be displayed before auto-hiding
     showosdmsg        = true,                   -- Toggle OSD messages
-    fade              = 80,                     -- Turn the clock transparent with a keybind, set 0 to disable (0 = full opaque, 255 = full transparent)
+    fade              = 80,                     -- Turn the clock translucent with a keybind, set 0 to disable (0 = full opaque, 255 = full transparent)
     locale            = "",                     -- Set your prefered locale, by default it uses Lua's default (English)
     autoenable        = "no",                   -- Set if the clock should be toggled automatically by default
     autoenable_langs  = "jpn, jp, kor, ko",     -- List languages for the clock to auto enable it
+
     -- Keybinds
     tempkey           = "c",                    -- Set keybind to toggle the clock for a brief time
     permakey          = "C",                    -- Set keybind to toggle the clock permanently
-    fadekey           = ";",                    -- Set keybind to make the clock translucid
+    fadekey           = ";",                    -- Set keybind to make the clock translucent
 }
 opt.read_options(user_opts, "osc-clock")
 

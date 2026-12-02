@@ -2,7 +2,7 @@
     mpv-osc-clock
     Copyright (c) cyberyurei2000 2024-2026
 
-    README                         ver NEXT
+    README                         ver 5.00
 -----------------------------------------------
 
 ■ Table of content
@@ -17,22 +17,31 @@
 ■ 1. About
     A mpv plugin that displays the system clock as an on-screen clock.
 
-    This project is licensed under the BSD 3-Clause License, check the "LICENSE" file for more details.
+    This project is licensed under the BSD 3-Clause License — check the "LICENSE" file for more details.
 
 
 ■ 2. How to use?
     By default, press the "c" key to display the clock for a brief time.
-  To toggle it permanently, press the "C" key.
+    To toggle it permanently, press the "C" key.
+
+    ----------------------------------------------------------------------------
+    ◎Default keybinds
+
+    "c" key: Enable the clock for a brief time
+    "C" key: Enable the clock permanently
+    ";" key: Make the clock translucent
+    ----------------------------------------------------------------------------
 
 
 ■ 3. Setup
-    1. Place the file "osc-clock.lua" inside your mpv scripts directory.
-    2. If you want to use one of the fonts from "TV-TIMER-FONT-V1.zip", place the font inside your mpv fonts directory.
+    1. Place the file "osc-clock.lua" inside the /scripts directory.
+    2. OPTIONAL: Place osc-clock.conf inside the /script-opts directory to customize settings.
+    3. OPTIONAL: If you want to use one of the fonts from "TV-TIMER-FONT-V1.zip", place it inside the /fonts directory.
 
     ----------------------------------------------------------------------------
-    Windows:   C:\Users\%username%\AppData\Roaming\mpv\
     Linux/BSD: ~/.config/mpv/
-    MacOS:     ~/Library/Application Support/mpv/
+    macOS:     ~/Library/Application Support/mpv/
+    Windows:   C:\Users\%username%\AppData\Roaming\mpv\
     ----------------------------------------------------------------------------
     ◎Folder structure
         mpv/
@@ -40,14 +49,14 @@
         ├── script-opts/
         │   └── osc-clock.conf
         └── scripts/
-        	└── osc-clock.lua
+            └── osc-clock.lua
 
         For more info, access: https://mpv.io/manual/master/#files
     ----------------------------------------------------------------------------
 
 
 ■ 4. Customization
-    Create a "osc-clock.conf" file inside your mpv script-opts directory
+    Create a "osc-clock.conf" file inside the /script-opts directory
 
     ----------------------------------------------------------------------------
     Windows:   C:\Users\%username%\AppData\Roaming\mpv\script-opts\osc-clock.conf
@@ -298,7 +307,7 @@
             ・Default: C
 
         fadekey
-            ・Set keybind to make the clock translucid.
+            ・Set keybind to make the clock translucent.
             ・Default: ;
 
 
@@ -307,18 +316,18 @@
 
     ----------------------------------------------------------------------------
     ◎Twitter archive link: https://web.archive.org/web/20220320123906/https://twitter.com/tvoped/status/1466992257962487811
-
-    ◎Source (Dead): https://www.dropbox.com/scl/fi/3lir00hds4o3xqr6hdwea/TV-TIMER-FONT-V1.zip?rlkey=xgnqhdotec8a9kf25nck7azg7&e=1&dl=0
     ----------------------------------------------------------------------------
 
 
 ■ 6. Changelog
-    2026/XX/XX ver NEXT
-        TODO
+    2026/12/02 ver 5.00
+        Features:
+            ・Add error handling for the following settings: locale, clock_format and date_format
+            ・Small optimizations
 
     2026/08/26 ver 4.02
         Bugfixes:
-            ・Fix a bug in Windows which causes the clock to display as "nil" at specific times with "clock_format" set to "12j" or "12jb"
+            ・Fix a bug on Windows which causes the clock to display as "nil" at specific times with "clock_format" set to "12j" or "12jb"
 
     2026/07/06 ver 4.01
         Bugfixes:
