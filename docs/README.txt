@@ -17,7 +17,7 @@
 ■ 1. About
     A mpv plugin that displays the system clock as an on-screen clock.
 
-    This project is licensed under the BSD 3-Clause License — check the "LICENSE" file for more details.
+    This project is licensed under the BSD 3-Clause License - check the "LICENSE" file for more details.
 
 
 ■ 2. How to use?

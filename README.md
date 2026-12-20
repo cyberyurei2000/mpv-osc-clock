@@ -44,7 +44,7 @@ For more details, see the [mpv documentation](https://mpv.io/manual/master/#file
 
 ## Customization
 
-You can change any aspect and behavior of the clock — check [Clock Customization](./docs/CUSTOMIZATION.md) for details on how to customize.
+You can change any aspect and behavior of the clock, check [Clock Customization](./docs/CUSTOMIZATION.md) for details on how to customize.
 
 ## Credits
 
@@ -54,4 +54,4 @@ You can get it in the [archive directory](./archive/) or from the releases page.
 
 ## License
 
-This project is licensed under the __BSD 3-Clause License__ — See the [LICENSE](./LICENSE) file for more details.
+This project is licensed under the __BSD 3-Clause License__ - See the [LICENSE](./LICENSE) file for more details.
